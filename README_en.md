@@ -79,7 +79,7 @@ The objectives of this project are as follows:
 
 ## 3. Page-wise Features
 
-### 3.1. [Main Page](https://annyeongee.github.io/project-koreanlanguage/index.html)
+### 3.1. [Main Page](https://annyeongeee.github.io/project-koreanlanguage/index.html)
 
 ---
 
@@ -250,7 +250,7 @@ The objectives of this project are as follows:
 
 ---
 
-### 3.2.1. Foreign Page ([en](https://annyeongee.github.io/project-koreanlanguage/index_en.html) / [ja](https://annyeongee.github.io/project-koreanlanguage/index_ja.html))
+### 3.2.1. Foreign Page ([en](https://annyeongeee.github.io/project-koreanlanguage/index_en.html) / [ja](https://annyeongeee.github.io/project-koreanlanguage/index_ja.html))
 
 ### 3.2.1.1. Header and Navigation
 ![18](https://github.com/user-attachments/assets/7868658d-5440-4cc1-8a8f-d992ed3894b8)
@@ -382,7 +382,7 @@ The objectives of this project are as follows:
 </br>
 </br>
 
-### 3.2.2. [Word Improve](https://annyeongee.github.io/project-koreanlanguage/pages/wordImprove_Korean.html)
+### 3.2.2. [Word Improve](https://annyeongeee.github.io/project-koreanlanguage/pages/wordImprove_Korean.html)
 ![24](https://github.com/user-attachments/assets/f0fcf103-907a-4b45-93d0-8c56f1f102ea)
 
 <br/>

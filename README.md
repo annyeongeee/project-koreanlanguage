@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/annyeongee/project-koreanlanguage/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/project-koreanlanguage/blob/main/README.md) | [日本語](https://github.com/annyeongee/project-koreanlanguage/blob/main/README_ja.md)
+[English](https://github.com/annyeongeee/project-koreanlanguage/blob/main/README_en.md) | [한국어](https://github.com/annyeongeee/project-koreanlanguage/blob/main/README.md) | [日本語](https://github.com/annyeongeee/project-koreanlanguage/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,7 +14,7 @@
 <br/><br/><br/>
 
 ## Link
-- 바로가기 (Web-site): https://annyeongee.github.io/project-koreanlanguage/index.html
+- 바로가기 (Web-site): https://annyeongeee.github.io/project-koreanlanguage/index.html
 - 기획서 (Figma Slide): https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv
 - 디자인 시안 (Figma): https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/project-koreanlanguage?m=auto&t=y4JyuIv1TENEOeXH-1
 
@@ -119,7 +119,7 @@
 
 <br/>
 
-### [Main Page](https://annyeongee.github.io/project-koreanlanguage/index.html)
+### [Main Page](https://annyeongeee.github.io/project-koreanlanguage/index.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -241,7 +241,7 @@
 
 <br/>
 
-### Sub Page: Main Page for foreigners: [en](https://annyeongee.github.io/project-koreanlanguage/index_en.html) / [ja](https://annyeongee.github.io/project-koreanlanguage/index_ja.html)
+### Sub Page: Main Page for foreigners: [en](https://annyeongeee.github.io/project-koreanlanguage/index_en.html) / [ja](https://annyeongeee.github.io/project-koreanlanguage/index_ja.html)
 <details>
   <summary>Click to expand</summary>
 
@@ -336,7 +336,7 @@
 
 <br/>
 
-### [Sub Page: 다듬은 말](https://annyeongee.github.io/project-koreanlanguage/pages/wordImprove_Korean.html)
+### [Sub Page: 다듬은 말](https://annyeongeee.github.io/project-koreanlanguage/pages/wordImprove_Korean.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -366,7 +366,7 @@
 <br/>
 
 ## Contact
-- GitHub: https://github.com/annyeongee
+- GitHub: https://github.com/annyeongeee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 
